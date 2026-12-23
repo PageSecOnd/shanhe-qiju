@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "chapter",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "volume",
+    "order",
+    "title",
+    "question",
+    "scope",
+    "words",
+    "stage",
+    "primary_events",
+    "see_also",
+    "claim_ids"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(CH)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+    },
+    "volume": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "question": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "scope": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "words": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "stage": {
+      "enum": [
+        "planned",
+        "brief",
+        "discovery",
+        "verification",
+        "extraction",
+        "claims",
+        "outline",
+        "draft",
+        "factcheck",
+        "audit",
+        "consistency",
+        "historical",
+        "editing",
+        "final",
+        "approved"
+      ]
+    },
+    "primary_events": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(EVT)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "see_also": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(CH)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(CLM)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    }
+  }
+}

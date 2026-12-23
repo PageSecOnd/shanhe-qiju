@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "claim",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "subject",
+    "statement",
+    "category",
+    "status",
+    "confidence",
+    "controversy",
+    "risks",
+    "evidence",
+    "counterevidence",
+    "source_ids",
+    "limitations",
+    "reviewed_by",
+    "author_task",
+    "review_report"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(CLM)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^(PERSON|ORG|EVT|POST)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+    },
+    "statement": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "category": {
+      "enum": [
+        "fact",
+        "judgment",
+        "debate",
+        "memory",
+        "propaganda",
+        "rumor",
+        "analysis",
+        "counterfactual"
+      ]
+    },
+    "status": {
+      "enum": [
+        "unverified",
+        "researching",
+        "provisionally_supported",
+        "verified",
+        "disputed",
+        "contradicted",
+        "rejected"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "unknown",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "controversy": {
+      "type": "boolean"
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "deaths",
+          "wealth",
+          "covert",
+          "persecution",
+          "motive",
+          "controversy",
+          "other"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "passage"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^(SRC)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+          },
+          "passage": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+$"
+          }
+        }
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "counterevidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source",
+          "passage"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "pattern": "^(SRC)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+          },
+          "passage": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+$"
+          }
+        }
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(SRC)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "reviewed_by": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "author_task": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "review_report": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  }
+}

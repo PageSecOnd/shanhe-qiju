@@ -1,0 +1,143 @@
+{
+  "source": [
+    {
+      "id": "SRC-TEST001",
+      "title": "虚构测试簿",
+      "creator": null,
+      "edition": "模拟版",
+      "kind": "private",
+      "access": "passage_verified",
+      "accessed": "2003-01-01",
+      "url": null,
+      "origin": "TEST-A",
+      "critique": [
+        "纯合成"
+      ],
+      "passages": [
+        {
+          "key": "P1",
+          "locator": "模拟页一",
+          "summary": "测试员参与模拟会"
+        }
+      ]
+    }
+  ],
+  "person": [
+    {
+      "id": "PERSON-TEST001",
+      "name": "虚构测试员",
+      "original": null,
+      "styles": [],
+      "aliases": [],
+      "romanizations": [],
+      "birth": "1970",
+      "death": null,
+      "education": [],
+      "controversies": [],
+      "status": "unverified",
+      "source_ids": [],
+      "claim_ids": []
+    }
+  ],
+  "organization": [
+    {
+      "id": "ORG-TEST001",
+      "name": "模拟部",
+      "aliases": [],
+      "start": "2001",
+      "end": "2002",
+      "status": "unverified",
+      "source_ids": [],
+      "claim_ids": []
+    }
+  ],
+  "event": [
+    {
+      "id": "EVT-TEST001",
+      "name": "模拟会",
+      "place": null,
+      "participants": [
+        "PERSON-TEST001"
+      ],
+      "start": "2001",
+      "end": "2002",
+      "status": "unverified",
+      "source_ids": [],
+      "claim_ids": []
+    }
+  ],
+  "office": [
+    {
+      "id": "POST-TEST001",
+      "title": "测试岗",
+      "holder": "PERSON-TEST001",
+      "organization": "ORG-TEST001",
+      "start": "2001",
+      "end": "2002",
+      "status": "unverified",
+      "source_ids": [],
+      "claim_ids": []
+    }
+  ],
+  "relationship": [
+    {
+      "id": "REL-TEST001",
+      "from": "PERSON-TEST001",
+      "to": "ORG-TEST001",
+      "kind": "membership",
+      "context": "模拟期",
+      "start": "2001",
+      "end": "2002",
+      "status": "unverified",
+      "source_ids": [],
+      "claim_ids": []
+    }
+  ],
+  "claim": [
+    {
+      "id": "CLM-TEST001",
+      "subject": "PERSON-TEST001",
+      "statement": "虚构测试员参与模拟会",
+      "category": "fact",
+      "status": "provisionally_supported",
+      "confidence": "low",
+      "controversy": false,
+      "risks": [],
+      "evidence": [
+        {
+          "source": "SRC-TEST001",
+          "passage": "P1"
+        }
+      ],
+      "counterevidence": [],
+      "source_ids": [
+        "SRC-TEST001"
+      ],
+      "limitations": [
+        "仅测试"
+      ],
+      "reviewed_by": null,
+      "author_task": "TEST-A",
+      "review_report": null
+    }
+  ],
+  "chapter": [
+    {
+      "id": "CH-TEST001",
+      "volume": 1,
+      "order": 1,
+      "title": "虚构测试章",
+      "question": "如何测试？",
+      "scope": "仅测试",
+      "words": 1,
+      "stage": "planned",
+      "primary_events": [
+        "EVT-TEST001"
+      ],
+      "see_also": [],
+      "claim_ids": [
+        "CLM-TEST001"
+      ]
+    }
+  ]
+}

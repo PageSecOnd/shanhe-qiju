@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "creator",
+    "edition",
+    "kind",
+    "access",
+    "accessed",
+    "url",
+    "origin",
+    "critique",
+    "passages"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(SRC)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "creator": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "edition": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "kind": {
+      "enum": [
+        "archive",
+        "private",
+        "press",
+        "scholarship",
+        "memoir",
+        "propaganda",
+        "popular",
+        "unconfirmed"
+      ]
+    },
+    "access": {
+      "enum": [
+        "discovered",
+        "metadata_verified",
+        "abstract_read",
+        "fulltext_read",
+        "passage_verified",
+        "inaccessible"
+      ]
+    },
+    "accessed": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "origin": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "critique": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "passages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "locator",
+          "summary"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+$"
+          },
+          "locator": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "summary": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    }
+  }
+}

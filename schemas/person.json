@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "person",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "original",
+    "styles",
+    "aliases",
+    "romanizations",
+    "birth",
+    "death",
+    "education",
+    "controversies",
+    "status",
+    "source_ids",
+    "claim_ids"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(PERSON)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "original": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "styles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "romanizations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "birth": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "death": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "school",
+          "start",
+          "end"
+        ],
+        "properties": {
+          "school": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "end": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "controversies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "status": {
+      "enum": [
+        "unverified",
+        "researching",
+        "reviewed"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(SRC)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "claim_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(CLM)-[A-Z0-9]+(-[A-Z0-9]+)*$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    }
+  }
+}
