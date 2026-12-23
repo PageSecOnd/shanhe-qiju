@@ -11,3 +11,7 @@
 ## 2026-12-24 · P1-01
 
 新增 planning/volume-outlines/01.md 与 planning/chapters/01.json，分配 CH-0001 至 CH-0012。记录宋案责任分层及黄埔分卷边界。更新 TASKS、PROGRESS、DECISIONS、HANDOFF 与本日志。未修改初纲、Schema、CI 或正文。
+
+## 2026-12-24 · P1-R01
+
+新增 [卷一独立复核](planning/reviews/01.md)，列出逐章意见、人物与卷界核查、四项退修条件。更新 TASKS、PROGRESS、DECISIONS、HANDOFF。原章卡、登记和初纲均未改动。

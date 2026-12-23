@@ -22,3 +22,13 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - python3 -m unittest discover -s tests -v 通过 12 项。
 - python3 /tmp/p1-01-check.py 为本次临时对照检查。按二级标题切分 Markdown，依次与初纲标题和 JSON 比较章号、次序、卷号、标题、字数、时空、核心问题与回指。逐条检查 planned、事件和主张空表、15 个非空标目、三段叙事与三组检索词。12 章合计 80,000 字，36 段、36 组，初纲 10 位重点人物均出现。脚本不随仓库交付，复核请独立重算。出现姓名不代表覆盖深度达标。
 - git diff --cached --check 通过。暂存清单仅两份规划及五份项目记录。干净索引副本复跑三项检查通过。
+
+## 2026-12-24 · P1-R01
+
+远端 main 为 5dac42340fe7a4e471ed302aa1ea63b85d0a1ccea40da253ac923ddc026b52b4，Actions 51389352538 成功。工作区无检出，HTTPS 克隆遇证书错误，按 D01 用连接器取回 36 份文件。排除环境自带的 .codex 后，本地 SHA-256 树与受审树 0f325c5ccb85e78f19f6f4e1533cf0cf357854e210ab828c7bb8fcd8071cc8e4 一致。git status -sb 和 git diff 干净，git log -3 --oneline 本地仅验证快照，远端最近三项另核为 5dac4234、29a3460b、aab14eac。
+
+[报告](planning/reviews/01.md)退修，下一项 P1-01-FIX。原有 12 条计划登记不变，正文与真实研究登记无新增。外部核读仅限报告所列段落，未作史实认证。Phase 1 未验收。
+
+- Python 3.12.16 虚拟环境复用已有锁定版本。python3 scripts/check.py 通过 8 类 Schema、12 条记录，python3 -m unittest discover -s tests -v 通过 12 项。
+- 临时 python3 /tmp/review01.py 首次误把章号计入段号，限定叙事小节后重跑。12 个完整对象、初纲章题、15 标目、三段与三组检索逐章相符，34 条回指，80,000 字。脚本不入仓。
+- git diff --cached --check 与六文件清单核对通过，干净索引副本复跑结构、单测与独立对照通过。
