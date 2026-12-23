@@ -50,3 +50,11 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - Python 3.12 虚拟环境使用锁定依赖。首次截取 pip 输出触发管道关闭，重跑 python3 -m pip install -r requirements.txt --no-index 成功。
 - 临时 python3 /tmp/recheck01.py 独立逐行解析，对比初稿登记与修订稿全部 11 键，核得 12 章、80,000 字、34 条回指、36 段叙事、36 组检索，只有四项 question 和一项 scope 变化。脚本不入仓。原审和卷界表无变化。
 - python3 scripts/check.py 通过 8 类 Schema、12 条登记。python3 -m unittest discover -s tests -v 通过 12 项。git diff --cached --check 及六文件清单通过，干净索引导出副本复跑结构、单测和章卡对照通过。
+
+## 2026-12-24 · P1-02
+
+输入 main 22e133c6，Actions 51395037954 成功。同步本地复验快照后 38 份文件与远端相同。卷一复验通过，卷二 12 章已交独立复核队列。累计 24 条 planned、150,000 字预算，正文 0 字。本次未新增外部核读、史料或实体主张。余八卷为初纲，Phase 1 尚未验收。
+
+- python3 scripts/check.py 通过 8 类 Schema、24 条记录。python3 -m unittest discover -s tests -v 通过 12 项。
+- 临时 python3 /tmp/sq02.py 逐章按章首、15 个标目及回指重建 JSON，与卷二全部 132 个字段对照，核初纲章题和十位重点人物列名，36 段叙事、36 组检索、49 条回指含 3 条跨卷、卷二 70,000 字。脚本不入仓，复核须独立计算。未验证检索命中率或历史判断。
+- git diff --cached --check 和七文件暂存清单通过。干净索引副本复跑以上三项通过。待审问题见 HANDOFF.md。

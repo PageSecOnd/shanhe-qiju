@@ -23,3 +23,7 @@
 ## 2026-12-24 · P1-R01-RECHECK
 
 新增 [卷一独立复验报告](planning/reviews/01-recheck.md)。四项整改通过，更新 TASKS、PROGRESS、DECISIONS 与 HANDOFF。原审、章卡和登记不变。未启动卷二或正文。
+
+## 2026-12-24 · P1-02
+
+新增 planning/volume-outlines/02.md 和 planning/chapters/02.json，登记 CH-0013 至 CH-0024。补充廖案取证界线、清党人员去向与卷间分工。同步 TASKS、PROGRESS、DECISIONS、HANDOFF 和本日志。卷一规划、审查记录、初纲和验证代码均未改动。
