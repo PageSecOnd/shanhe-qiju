@@ -40,3 +40,13 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - python3 scripts/check.py 通过 8 类 Schema、12 条登记。python3 -m unittest discover -s tests -v 通过 12 项。
 - python3 /tmp/fix01.py 调用临时章卡对照脚本，按标题和标目逐章与初纲及 JSON 比较，并对比输入快照。12 章 80,000 字，36 段叙事、36 组检索、10 位重点人物、34 条回指。仅四项 question 及一项 scope 变化。原复核、初纲、卷二分工表逐字未变。脚本不入仓，复验需独立核算。
 - git diff --cached --check 及七文件清单检查通过，干净索引副本复跑上述三项通过。检查结果不证明历史事实或解释成立。
+
+## 2026-12-24 · P1-R01-RECHECK
+
+远端 main 受验提交 738457862458117b017c1ebe97995c33cdd2ce0f179eaaf9b3e1e87647eac21d，Actions 51393362148 成功。按父链核 cdc5de85 与 5dac4234。依 D01 更新临时验证仓，三份快照树均与对应远端一致。git status -sb、git log -3 --oneline、git diff、git fsck --no-dangling 及跨版本差异检查完成。
+
+[独立复验](planning/reviews/01-recheck.md)通过，F1–F4 关闭。仅交接 P1-02。卷一 12 章保持 planned，其他九卷仍为初纲。未新增史料核读、实体登记、正文或版本标签。Phase 1 未整体验收。
+
+- Python 3.12 虚拟环境使用锁定依赖。首次截取 pip 输出触发管道关闭，重跑 python3 -m pip install -r requirements.txt --no-index 成功。
+- 临时 python3 /tmp/recheck01.py 独立逐行解析，对比初稿登记与修订稿全部 11 键，核得 12 章、80,000 字、34 条回指、36 段叙事、36 组检索，只有四项 question 和一项 scope 变化。脚本不入仓。原审和卷界表无变化。
+- python3 scripts/check.py 通过 8 类 Schema、12 条登记。python3 -m unittest discover -s tests -v 通过 12 项。git diff --cached --check 及六文件清单通过，干净索引导出副本复跑结构、单测和章卡对照通过。

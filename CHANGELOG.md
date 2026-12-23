@@ -19,3 +19,7 @@
 ## 2026-12-24 · P1-01-FIX
 
 修订 planning/volume-outlines/01.md 及 planning/chapters/01.json，补司法尾段、国会程序、护法分期和两党授权表。补强其他章节取样与检索。同步 TASKS、PROGRESS、HANDOFF、DECISIONS 及本日志，保留原复核全文。
+
+## 2026-12-24 · P1-R01-RECHECK
+
+新增 [卷一独立复验报告](planning/reviews/01-recheck.md)。四项整改通过，更新 TASKS、PROGRESS、DECISIONS 与 HANDOFF。原审、章卡和登记不变。未启动卷二或正文。

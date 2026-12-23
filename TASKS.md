@@ -5,9 +5,9 @@ P0 为当前依赖链，P1 为后续研究与审计，P2 为出版准备。未�
 |编号与优先级|依赖|一次任务与输出|验收|
 |---|---|---|---|
 |G0 P0 已完成|环境审计|根规范、docs、planning、schemas、scripts、tests 和交接|初纲、隔离测试和恢复入口齐备|
-|P1-01 P0 已修订，待复验|G0|卷一详细章卡 planning/volume-outlines/01.md 和 planning/chapters/01.json|暂按十二章，逐章有问题、起讫、材料方向、平民线索、排除项、跨卷接口与字数，合计约八万，JSON 通过|
-|P1-01-FIX P0 修订已提交|P1-R01 退修|修订卷一章卡与登记，逐项回报 F1–F4|按复核报告验收，独立复验前阻塞 P1-02|
-|P1-R01-RECHECK P0 待办|P1-01-FIX|独立复验 planning/reviews/01-recheck.md|逐项裁定 F1–F4，未通过不得放行 P1-02|
+|P1-01 P0 规划已通过|G0|卷一详细章卡 planning/volume-outlines/01.md 和 planning/chapters/01.json|暂按十二章，逐章有问题、起讫、材料方向、平民线索、排除项、跨卷接口与字数，合计约八万，JSON 通过|
+|P1-01-FIX P0 已完成|P1-R01 退修|修订卷一章卡与登记，逐项回报 F1–F4|按复核报告验收，独立复验前阻塞 P1-02|
+|P1-R01-RECHECK P0 已通过|P1-01-FIX|独立复验 planning/reviews/01-recheck.md|逐项裁定 F1–F4，未通过不得放行 P1-02|
 |P1-02 至 P1-10 P0|卷一复验通过及前卷接口|每次一卷，沿用两份 NN 文件|核对前卷及专题卷分工，未知事件 ID 留空，变更留理由|
 |P1-R01 至 R10 P0|对应章卡|另开任务写 planning/reviews/NN.md|逐章对照初纲，列遗漏、重叠和修订结果|
 |P1-X P0|十卷复核|planning/coverage.md|核章数、总字数、跨卷主叙矩阵、重复与孤立回指，遗留清零再验收|
@@ -38,3 +38,7 @@ P0 为当前依赖链，P1 为后续研究与审计，P2 为出版准备。未�
 ## 2026-12-24 · P1-01-FIX
 
 修订者已交付[章卡](planning/volume-outlines/01.md)与[登记](planning/chapters/01.json)。[原复核](planning/reviews/01.md)保留。下一项 P1-R01-RECHECK，独立复验人未分配。卷二仍阻塞，未作历史判断。
+
+## 2026-12-24 · P1-R01-RECHECK
+
+独立复验任务 P1-R01-RECHECK 已完成。[复验报告](planning/reviews/01-recheck.md)判定 F1–F4 均通过，P1-01-FIX 结项。P1-02 依赖已满足，尚未开始。余项随卷一研究简报追查，原审保留。
