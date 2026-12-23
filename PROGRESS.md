@@ -32,3 +32,11 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - Python 3.12.16 虚拟环境复用已有锁定版本。python3 scripts/check.py 通过 8 类 Schema、12 条记录，python3 -m unittest discover -s tests -v 通过 12 项。
 - 临时 python3 /tmp/review01.py 首次误把章号计入段号，限定叙事小节后重跑。12 个完整对象、初纲章题、15 标目、三段与三组检索逐章相符，34 条回指，80,000 字。脚本不入仓。
 - git diff --cached --check 与六文件清单核对通过，干净索引副本复跑结构、单测与独立对照通过。
+
+## 2026-12-24 · P1-01-FIX
+
+远端输入 cdc5de85，Actions 51391961629 成功。补齐本地缺少的复核提交后，37 个文件逐份与远端核对一致。修订[卷一规划](planning/volume-outlines/01.md)及[章表](planning/chapters/01.json)，四项位置与未决问题见 [HANDOFF](HANDOFF.md)。原审查记录不变，等待独立复验。未新增正文、外部核读或真实研究记录，版本里程碑未推进。
+
+- python3 scripts/check.py 通过 8 类 Schema、12 条登记。python3 -m unittest discover -s tests -v 通过 12 项。
+- python3 /tmp/fix01.py 调用临时章卡对照脚本，按标题和标目逐章与初纲及 JSON 比较，并对比输入快照。12 章 80,000 字，36 段叙事、36 组检索、10 位重点人物、34 条回指。仅四项 question 及一项 scope 变化。原复核、初纲、卷二分工表逐字未变。脚本不入仓，复验需独立核算。
+- git diff --cached --check 及七文件清单检查通过，干净索引副本复跑上述三项通过。检查结果不证明历史事实或解释成立。

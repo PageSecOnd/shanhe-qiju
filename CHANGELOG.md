@@ -15,3 +15,7 @@
 ## 2026-12-24 · P1-R01
 
 新增 [卷一独立复核](planning/reviews/01.md)，列出逐章意见、人物与卷界核查、四项退修条件。更新 TASKS、PROGRESS、DECISIONS、HANDOFF。原章卡、登记和初纲均未改动。
+
+## 2026-12-24 · P1-01-FIX
+
+修订 planning/volume-outlines/01.md 及 planning/chapters/01.json，补司法尾段、国会程序、护法分期和两党授权表。补强其他章节取样与检索。同步 TASKS、PROGRESS、HANDOFF、DECISIONS 及本日志，保留原复核全文。
