@@ -1,0 +1,204 @@
+[
+  {
+    "id": "CH-0001",
+    "volume": 1,
+    "order": 1,
+    "title": "晚清危机与海路",
+    "question": "战事消息、请愿书和私人信件能否沿同一条海路抵达不同的政治听众？",
+    "scope": "1894—1895 年，广州、香港、上海与檀香山之间的航线，必要时回看此前的移民路径。",
+    "words": 4800,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0002",
+      "CH-0003"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0002",
+    "volume": 1,
+    "order": 2,
+    "title": "兴中会的募款",
+    "question": "从认捐到实际支用，谁能改变一笔钱的用途，谁有权要求交代？",
+    "scope": "1894—1905 年，檀香山、香港、广州与惠州，按筹款批次取样。",
+    "words": 5600,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0001",
+      "CH-0003",
+      "CH-0004"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0003",
+    "volume": 1,
+    "order": 3,
+    "title": "同盟会的结合",
+    "question": "共同纲领在何种事务上能约束原有团体和地方分会？",
+    "scope": "1903—1911 年，东京、横滨、上海及南洋分会，聚焦 1905 年前后。",
+    "words": 6000,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0002",
+      "CH-0004",
+      "CH-0007"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0004",
+    "volume": 1,
+    "order": 4,
+    "title": "起义与地方新军",
+    "question": "外部策划与营内联络在什么条件下能让士兵共同采取行动？",
+    "scope": "1906 年至 1911 年 10 月武昌起事初期，取萍浏醴、广州、汉口与武昌为对照。",
+    "words": 6500,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0003",
+      "CH-0005"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0005",
+    "volume": 1,
+    "order": 5,
+    "title": "辛亥的各省",
+    "question": "宣布独立以后，谁能让地方印信、税款和驻军听从新的命令？",
+    "scope": "1911 年 5 月至 1912 年初，四川、湖北、湖南、上海与江苏，取成都、武昌、长沙、上海、南京为观察点。",
+    "words": 7600,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0004",
+      "CH-0006",
+      "CH-0009"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0006",
+    "volume": 1,
+    "order": 6,
+    "title": "民国的建立",
+    "question": "南北双方能以什么换取停战、退位和临时政府权力的移交？",
+    "scope": "1911 年 11 月至 1912 年 4 月，汉口、上海、南京、北京，兼查列强驻华机构的观察。",
+    "words": 7000,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0005",
+      "CH-0007",
+      "CH-0010"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0007",
+    "volume": 1,
+    "order": 7,
+    "title": "议会与组党",
+    "question": "选举所得的议席能给政党多少组织内阁的实际能力？",
+    "scope": "1912 年春至 1913 年 3 月，以上海、北京为枢纽，在湖南与江苏各选一处选区。",
+    "words": 6200,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0003",
+      "CH-0006",
+      "CH-0008",
+      "CH-0009"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0008",
+    "volume": 1,
+    "order": 8,
+    "title": "宋教仁遇刺",
+    "question": "从现场行为到上级授意，现有材料可能分别证明哪一层责任，证据在哪一步中断？",
+    "scope": "1913 年 3 月至 1914 年底，上海车站、上海司法与租界警务辖区、北京；案前仅回查涉案往来，后出叙述另标形成时间。",
+    "words": 8200,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0007",
+      "CH-0009"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0009",
+    "volume": 1,
+    "order": 9,
+    "title": "二次革命",
+    "question": "司法、议会和地方举兵三条路径，在不同政治参与者眼中何时仍然可行？",
+    "scope": "1913 年 3 月至 1914 年初，北京、上海、江西、江苏与广东，重点比较赣宁两地。",
+    "words": 6000,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0005",
+      "CH-0007",
+      "CH-0008",
+      "CH-0010"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0010",
+    "volume": 1,
+    "order": 10,
+    "title": "袁世凯称帝与反对者",
+    "question": "谁能给改变国体的主张提供有效授权，谁又能阻止它落地？",
+    "scope": "1914 年初至 1917 年夏，北京、东京、昆明与川南，1916 年以后仅追到护法争端的制度前提。",
+    "words": 6300,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0006",
+      "CH-0009",
+      "CH-0011"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0011",
+    "volume": 1,
+    "order": 11,
+    "title": "护法的财源",
+    "question": "一个自称维护法统的政府，怎样把议员的授权变成可以按月支付的军饷？",
+    "scope": "1917 年夏至 1923 年初，广州、上海、香港及西南各省联系线，重点查广州与珠江沿岸。",
+    "words": 7600,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0010",
+      "CH-0012"
+    ],
+    "claim_ids": []
+  },
+  {
+    "id": "CH-0012",
+    "volume": 1,
+    "order": 12,
+    "title": "改组与第一次国共合作",
+    "question": "两个仍有各自组织的政党如何约定成员资格、纪律和共同工作的权限？",
+    "scope": "1922 年至 1924 年初，上海、广州与莫斯科的联络线，止于国民党一大及紧接的中央组织分工。",
+    "words": 8200,
+    "stage": "planned",
+    "primary_events": [],
+    "see_also": [
+      "CH-0003",
+      "CH-0007",
+      "CH-0011"
+    ],
+    "claim_ids": []
+  }
+]

@@ -7,3 +7,7 @@
 修正 CI 检出方式，记录首次远端读回和失败日志。
 
 补记 CI 修复后本地双格式检出测试和远端通过记录。
+
+## 2026-12-24 · P1-01
+
+新增 planning/volume-outlines/01.md 与 planning/chapters/01.json，分配 CH-0001 至 CH-0012。记录宋案责任分层及黄埔分卷边界。更新 TASKS、PROGRESS、DECISIONS、HANDOFF 与本日志。未修改初纲、Schema、CI 或正文。
