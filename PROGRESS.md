@@ -11,3 +11,5 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 质量边界见 [数据约定](docs/DATA.md)。PDF 样张阻塞，EPUB 仅验证归档完整性。尚无历史事实审查结果。
 
 远端初次提交 7d73bec8 的 34 份文件从 main 逐一读回，均与验收副本一致。另计初纲标题、章题和预算为 10、120、80 万。Actions 51386672442 在 checkout@v4 获取 64 位提交时三次报 couldn't find remote ref，后续步骤未运行。改为显式初始化对象格式并比对 HEAD，复跑结果以该修订的 Actions 记录为准。
+
+修订 aab14eac 的 [Actions 51386921436](https://github.com/PageSecOnd/shanhe-qiju/actions/runs/51386921436) 已成功。逐步核对日志，确切检出、Python 3.12、联网安装依赖、结构检查和 12 项单元测试均通过。另在两个临时 Git 仓运行工作流检出片段，SHA-1 与 SHA-256 均核对 HEAD 成功。第二次通过连接器读回 main 全部 34 个文件，内容一致。
