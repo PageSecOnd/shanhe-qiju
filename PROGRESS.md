@@ -68,3 +68,11 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - 临时 python3 /tmp/r02.py 独立逐章重建登记并比较 132 键、章序、初纲题名、15 标目、36 段叙事、36 组检索、十位重点人物和 49 条回指（含 3 条跨卷），70,000 字。脚本不入仓。
 - 首次沿用的临时虚拟环境路径已失效，系统 Python 3.12.16 检查通过。新建 /tmp/r02-venv 复用锁定依赖，python3 -m pip install -r requirements.txt --no-index 成功；python3 scripts/check.py 通过 8 类 Schema 和 24 条登记，python3 -m unittest discover -s tests -v 通过 12 项。
 - git diff --cached --check 与六文件清单通过，干净索引副本复跑结构、单测与独立章卡对照通过。
+
+## 2026-12-26 · P1-02-FIX
+
+输入 main b911f3d4，Actions 51932588035 成功。同步本地原审快照后 41 份文件逐份与远端一致，git status、log、diff 及 fsck 检查完成。F1–F4 已修订，等待独立复验。修改位置、字段差异及余项见 [HANDOFF](HANDOFF.md)。累计 24 条 planned，150,000 字预算，正文零字。本次未新增外部核读或真实实体、事件及主张。Phase 1 尚未验收。
+
+- Python 3.12.16 独立虚拟环境复用锁定依赖，python -m pip install -r requirements.txt --no-index 成功。python scripts/check.py 通过 8 类 Schema、24 项登记，python -m unittest discover -s tests -v 通过 12 项。
+- 临时 python /tmp/sq02-fix-check.py 逐章对照改前快照、章卡、初纲与 JSON，拒重键，对照 132 个键值、15 标目及每章三步叙事。共 12 章、70,000 字、36 段叙事、36 组检索、十位重点人物、49 条回指（3 条跨卷），仅四项 question 和六项 scope 变化。原复核、卷一章卡及登记、卷一两份审查与初纲逐字不变。脚本不入仓，独立复验需重算。
+- 七文件清单及 git diff --cached --check 通过，从干净索引副本复跑以上三项通过。测试只验证结构和一致性。
