@@ -1,22 +1,18 @@
-# 交接 · P1-ROLL / CH-0001 → W-CH-0001-VERIFY
+# 交接 · W-CH-0001-VERIFY → W-CH-0001-EXTRACT
 
-按 AGENTS.md 恢复 PageSecOnd/shanhe-qiju main，核最新提交及对应 Actions；按 D01 不推送临时验证历史。输入 b066dc8abfa1feba57d591f8a1b2e73bf8e93d8bd31148837c1a68461f91bd15（P1-R02-RECHECK），原 CI 51935204709 成功。所有者2026-12-26授权分卷滚动开发，D15 为路线依据。
+按 AGENTS.md 恢复 PageSecOnd/shanhe-qiju main，核最新提交及对应 Actions；D01 不推送临时验证历史。本轮输入 89f428f4b8078d8c9f2389dfc90d677269afb15f060c9b8f03e152a1bfba6e41，原 CI 51936279504 成功。D15 为滚动路线依据，卷三仍暂缓。
 
-## 当前进度及文件
+## 本轮产物与状态
 
-- 卷一、二独立规划[复验一](planning/reviews/01-recheck.md)、[复验二](planning/reviews/02-recheck.md)通过；原审及章卡不动。24章预算150,000字，卷一80,000、卷二70,000。CH-0001 4800字预算，stage discovery；23章 planned。0字正文、0正式实体／主张、0批准章。
-- [路线](ROADMAP.md)、[任务队列](TASKS.md)、[决策](DECISIONS.md)已改：v0.2–v0.5 全书目标保留，按章完成局部等效准备后可以写作，P1-03 暂缓非取消。
-- [研究简报](research/notes/CH-0001/brief.md)、[首轮发现](research/notes/CH-0001/discovery.md)、[来源登记](sources/registry/CH-0001.json)、[访问记录](sources/access-log/2026-12-26-CH-0001.md)、[待补查](research/notes/access-needed.md)已落库。13个来源：9个 passage_verified（只查部分文本）、2个 metadata_verified、2个 inaccessible。未核原印本、扫描版面、官署签收或具体通航与私人收信；不得把段落核读当史实认证。
-- 上书正文及编注、后出年谱、后出兴中会载本须区分：编注所称卷期/历法不是实际递交或李鸿章亲阅证明；宣言文字的载本链与1894原件不可混同。FRUS 清日外交文件仅支持相关官方消息来源及文件日期。美国公使函附报纸剪辑是关联来源链；华人职业与平等诉求不能外推全体侨民。具体汇款和家书仍缺。
+- 读 [简报](research/notes/CH-0001/brief.md)、[首轮发现](research/notes/CH-0001/discovery.md)、[核验报告](research/notes/CH-0001/verification.md)、[登记](sources/registry/CH-0001.json)、[本轮访问](sources/access-log/2026-12-26-CH-0001-VERIFY.md)、[待补查](research/notes/access-needed.md)。首13项均有本轮实际尝试/核读，增7项。14 passage_verified、4 metadata_verified、2 inaccessible，22段。无全文通读或史实签核。
+- CH-0001 stage verification（窄范围）；其余23章 planned。卷一80,000、卷二70,000，首章4800预算保留。两卷原规划及复核保持不变；0正式实体、主张、正文和批准章。
+- 014 上海图书馆引荐函局部影像，不能证李亲阅/收讫；015、016是待查异文，未见清晰同期刊面。017日文转录与010同官方宣战链；无同航目标战讯。018一月清单仅方法对照。019与007同书，转引Star与005关联，其法案未成法律说法待法令核对；020与005同外交官相邻记录。没有具体家庭汇款、家信或许可个案。
 
-## 下一任务仅 W-CH-0001-VERIFY
+## 下一任务 W-CH-0001-EXTRACT（只做 Evidence Extraction）
 
-读上述文件、卷一 CH-0001 章卡及 [史料政策](docs/SOURCE_POLICY.md)、[核查程序](docs/FACT_CHECKING.md)、[引用规范](docs/CITATION_STANDARD.md)、[工作流](docs/WORKFLOW.md)。输出 research/notes/CH-0001/verification.md，新增分日访问日志，按实际证据更新来源注册（原 ID 不复用）。不要将首轮搜索结果或后出编注代作原件，不预设上书受挫导致转向。
+1. 读取上述报告第四节的**准入清单**，逐项重新打开可读来源，输出 research/notes/CH-0001/evidence.md。每段标 SRC ID/P键、版本层次、精确定位、语境、转述/必要短引、译文、支持范围、反证、独立性、未证部分；遵守 [引用规范](docs/CITATION_STANDARD.md)、[核查程序](docs/FACT_CHECKING.md)、[工作流](docs/WORKFLOW.md)。012、015、016等元数据和失访项不得进入证据；018只作方法注。
+2. 任何本轮失访的材料不能默认为可复核，记新增访问记录及状态。无证内容不得伪造。不得给主张 verified，不创建正文或以本任务替代独立抽审。
+3. 明确后续 P2-P/P2-E 所需的身份消歧及唯一主章候选，但实体登记、主张登记须另行执行。若实读证据不足，可退回补查 W-CH-0001-VERIFY-SUPP；优先原刊及官署收讫、同航次消息、正式法规、同期通信/1929原载本、平民个案。无法补齐则按报告裁剪提纲；不可为4800字强行叙事。
+4. 按 README 运行结构检查与全单测、章卡一致性/暂存检查。更新 TASKS、PROGRESS、CHANGELOG、HANDOFF，提交并核对应远端 CI。后续仍按 TASKS 的实体、主张、独立抽审、提纲、初稿顺序，无自签核。
 
-1. Q1 查《萬國公報》69、70卷同期影像、标题、历法及实刊日期；追李鸿章官署递呈、收讫、引荐函、初稿/刊本，区分撰写、送达、刊印、阅读，缺记录留空。
-2. Q2 在香港及檀香山同期报纸、海关/船期记录中取一个可核离到样本，对照战讯日期、刊出和转引。不能证实同航或实际阅读时限于传播条件。
-3. Q3 追晚出回忆、1929年载本和不同解释原出处，检查先有关系与战讯传播的时间窗口。Q4 查中文决议、地方政府文件、许可、侨批及家信，区分个案和代表性。
-4. 逐问题标示原件／复制／转录／翻译及来源链，主动反证；失败登记待人工补查。可按有充分证据的窄范围完成核验或留任务未结，但不得提高 confidence、编造页码及实体。若内容必须缩窄，明确哪些部分不得进入提纲。不得自行将任何历史主张签核为 verified。
-5. 执行 README 两项检查、全部单测、暂存检查及与原章卡一致性检查。更新 TASKS、PROGRESS、CHANGELOG、HANDOFF；需要调整路线才写 DECISIONS。可审查提交及远端 CI 按 D01 核实。
-
-停止条件：版本核验报告与记录交付后，交 W-CH-0001-EXTRACT 或补查同阶段；后续依 TASKS 完成实体、主张、章级独立抽审、提纲，方可动笔。不要自行进入初稿、独立签核、其他章或第三卷规划。
+停止于 evidence.md 与相应记录交付。不要执行第三卷、下一章、初稿或独立签核。

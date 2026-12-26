@@ -99,3 +99,13 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - 临时 Python 对照检查通过：原24条登记仅 CH-0001 stage 变动，12+12章和总预算保持不变；13来源按状态分布及段落非空规则一致，17段。结构检查不验证来源真伪、解释或独立性。
 - 独立虚拟环境 /tmp/sq-roll-venv（复用系统已安装的锁定版本）执行 python -m pip install -r requirements.txt --no-index、结构检查与12项单测通过。12 文件暂存清单、git diff --cached --check、git fsck --no-dangling 通过。
 - 从 git checkout-index 导出的干净暂存副本复跑结构和12项单测均通过。正式远端 SHA 与 CI 由发布后核对，下次恢复以 GitHub 对应事件记录为准。
+
+## 2026-12-26 · W-CH-0001-VERIFY
+
+远端 main 输入 89f428f4b8078d8c9f2389dfc90d677269afb15f060c9b8f03e152a1bfba6e41，Actions 51936279504 成功。按 D01 将47个远端文件与临时快照逐份比较一致，核 Git 状态、历史及差异。交付 [核验报告](research/notes/CH-0001/verification.md)、[访问日志](sources/access-log/2026-12-26-CH-0001-VERIFY.md)，登记首批13项本轮结果及7新增版本，14 passage_verified、4 metadata_verified、2 inaccessible，22段。0全文通读、0正式实体及主张、0字正文。首章进入 verification，限可读证据提取，其余23章不变。全书规划及卷一、二原审不改，卷三继续暂缓。
+
+已打开上海图书馆引荐函局部影像、日本宣战日文转录与档案展页、Glick第10章、FRUS No.36、旅客清单转录；其余访问、异文与失访见报告、日志。未取得1894年同期刊面/收件、具体同航战讯、正式法律结局、早期宣言载本或家庭个案；无权限绕行、付费、全文入库。后续只按窄范围提取，欠证在提纲前补查或裁剪，未自行签核。
+
+- 独立虚拟环境 /tmp/sq-verify-venv，python -m pip install -r requirements.txt --no-index 成功；python scripts/check.py：8类 Schema、44条生产记录（24章+20来源）；python -m unittest discover -s tests -v：12项通过。
+- 临时 Python 对照基线：首章仅 stage 修改，24章150,000字、首章4800不变；首13 ID和17段原文不变，新增后20来源22段，状态与段落规则一致；两卷章卡、独立复验、初纲及首轮日志逐字不变。git fsck --no-dangling 通过。
+- 九文件暂存清单与 git diff --cached --check 通过，从 git checkout-index 导出的干净暂存副本复跑结构检查、12单测均通过。正式远端 SHA 与 CI 由发布后核对，下次恢复以对应 GitHub push 事件记录为准。

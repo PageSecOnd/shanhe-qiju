@@ -71,8 +71,8 @@ P0 为当前依赖链，P1 为后续研究与审计，P2 为出版准备。自 D
 |P1-ROLL P0 已实施|所有者批准、两卷复验通过|ROADMAP、TASKS、DECISIONS；保留全书版本尺度、初纲及全部独立审查|
 |W-CH-0001-BRIEF P0 已完成|P1-R01-RECHECK|research/notes/CH-0001/brief.md，四个问题、反例、平民、范围及预算|
 |W-CH-0001-DISCOVERY / P2-S-CH-0001 P0 首轮已交|简报|research/notes/CH-0001/discovery.md、sources/registry/CH-0001.json、访问日志、待补查；后续发现随验证补充|
-|W-CH-0001-VERIFY P0 进行中，下一任务|首轮检索|同目录 verification.md，逐版本核可访问原文、历法、递呈与刊出、匹配航次、独立链及反证；更新登记与日志，缺证要说明缩窄范围，未解决问题不准作为事实|
-|W-CH-0001-EXTRACT P1|验证完成或对可证范围作明确裁剪|evidence.md，按来源段落键提取、限义、语境、异文及反证；保持证据与主张区分|
+|W-CH-0001-VERIFY P0 窄范围完成（非签核）|首轮检索|同目录 verification.md，逐版本核可访问原文、历法、递呈与刊出、匹配航次、独立链及反证；更新登记与日志，缺证要说明缩窄范围，未解决问题不准作为事实|
+|W-CH-0001-EXTRACT P0 下一任务|验证完成且仅限报告准入的段落|evidence.md，按来源段落键提取、限义、语境、异文及反证；保持证据与主张区分|
 |P2-P-CH-0001 / P2-E-CH-0001 P1|实读材料、提取|每批至多5人、每批一个事件及必要组织／关系／任职，出处、消歧、分期、唯一主章；缺必要证据留笔记而非造记录|
 |W-CH-0001-CLAIMS P1|提取和必要实体|verification/claims/ 内本章主张批次，正反证、风险、来源、适用范围、唯一 ID；不得自行标 verified；同步 chapter claim_ids|
 |P2-R-CH-0001 / P4-B-CH-0001 / P4-A-CH-0001 P1|本章数据及实读版本（可分任务）|独立数据样本与版本/定位/引用转换抽审，按原每批最多5版本; 章级准入报告，未通过退回，不代替正文 Citation Audit；时间轴冲突登记|
@@ -81,3 +81,7 @@ P0 为当前依赖链，P1 为后续研究与审计，P2 为出版准备。自 D
 |W-CH-0001-FACTCHECK → AUDIT → CONSISTENCY → HISTORICAL → EDITING → FINAL → APPROVED P1|前一阶段各自独立执行|逐阶段按 WORKFLOW 与 FACT_CHECKING 留报告及版本；重大核查和写作相分离，终审放行前不标 approved|
 |P1-PILOT-REVIEW P1|试点初稿及审校报告|独立评估证据质量、工作量与文体，再建议 CH-0002 排程；不是全卷或全书验收|
 |P1-03 P0 依赖已满足，暂缓|P1-R02-RECHECK|保留原十二章、90,000 字规划任务与审查链，所有者可另行调度|
+
+## 2026-12-26 · W-CH-0001-VERIFY
+
+[核验报告](research/notes/CH-0001/verification.md)与[访问日志](sources/access-log/2026-12-26-CH-0001-VERIFY.md)已交。首13项逐项核验，增7项；14段落核读、4元数据、2不可访问，22段。仅窄范围放行证据提取，独立复核尚未分配。补查 Q1 原刊/收讫、Q2 同航战讯、Q3 1929载本/当时通信、Q4 正式法令/个案，提纲前必须裁剪未证内容；必要时另开 W-CH-0001-VERIFY-SUPP，输出新增日志、登记与补查结论。不得把来源核验当史实核验。仍不启动第三卷。

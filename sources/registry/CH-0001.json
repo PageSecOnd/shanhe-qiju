@@ -11,7 +11,9 @@
     "origin": "SUN-PETITION-WANGUO-69-70",
     "critique": [
       "网站注明据《萬國公報》第69、70卷，标题及分段依据后出全集，日期据后出年谱；未见同期刊本、上呈原件及官署收件记录。",
-      "呈文系向官员陈述的政策建议及自我陈述，不能直接证明作者唯一动机、政策成效或实际送达。"
+      "呈文系向官员陈述的政策建议及自我陈述，不能直接证明作者唯一动机、政策成效或实际送达。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "与014引荐函可对照；但014不是呈文副本。015刊期照片说明冲突、016后出发现记 OCR 异文均待查同期刊本。"
     ],
     "passages": [
       {
@@ -48,7 +50,9 @@
     "origin": "KMT-SUN-CHRONOLOGY",
     "critique": [
       "党史系统的后出年谱；有回顾性组织动机叙述，非同期船票或信函。",
-      "与呈文编注引用的年谱可能共享日期来源，不计作独立确认。"
+      "与呈文编注引用的年谱可能共享日期来源，不计作独立确认。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "旧历九月/新历十月仅年谱标记；不可直接等同两个卷次的实际发行日。"
     ],
     "passages": [
       {
@@ -64,12 +68,13 @@
     "creator": null,
     "edition": "香港历史文本搜索系统 OCR，第1页（URL参数 p=1）；版面未看",
     "kind": "press",
-    "access": "metadata_verified",
+    "access": "inaccessible",
     "accessed": "2026-12-26",
     "url": "https://hkintexts.histsyn.com/series/histsyn-china-mail-engine/items/1894-10-19?p=1",
     "origin": null,
     "critique": [
-      "首开返回广告区 OCR，后续打开另一行返回不可访问；混行、错字明显，尚未核影像。可用于航运检索线索，不支持实际航次。"
+      "首开返回广告区 OCR，后续打开另一行返回不可访问；混行、错字明显，尚未核影像。可用于航运检索线索，不支持实际航次。",
+      "本轮直接重开失败，保留上轮已见 OCR 及版本信息；本轮状态以当前不可访问记。"
     ],
     "passages": []
   },
@@ -84,7 +89,8 @@
     "url": "https://www.loc.gov/resource/sn99021999/1894-09-06/ed-1/?st=text",
     "origin": null,
     "critique": [
-      "检索摘要出现经檀香山的东亚消息，但直接打开失败；不得据摘要推导航期、实际到港或战讯真实性。"
+      "检索摘要出现经檀香山的东亚消息，但直接打开失败；不得据摘要推导航期、实际到港或战讯真实性。",
+      "本轮正文与项目入口均无法打开。"
     ],
     "passages": []
   },
@@ -100,7 +106,9 @@
     "origin": "WILLIS-STAR-HONOLULU-18940215",
     "critique": [
       "外交函与附件报纸是相互关联的转引链，不能视为两个独立佐证。英语报道的选材、称谓及可能转译需批判；非当事华人手稿。",
-      "诉求与法律实际通过、执行、个人态度分开；不采用报纸估算会众作统计。"
+      "诉求与法律实际通过、执行、个人态度分开；不采用报纸估算会众作统计。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "020为同一外交官上一日函，019明确再引 Star；独立性勿重复计数。"
     ],
     "passages": [
       {
@@ -131,7 +139,9 @@
     "url": "https://ags.hawaii.gov/wp-content/uploads/2019/04/chinese-bureau_fa.pdf#page=3",
     "origin": "HAWAII-CHINESE-BUREAU-GUIDE",
     "critique": [
-      "现代馆藏指南而非1894年许可原件。描述可用类别，不证明任一特定人员记录在册；许可条文需另核。"
+      "现代馆藏指南而非1894年许可原件。描述可用类别，不证明任一特定人员记录在册；许可条文需另核。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "本轮再次打开 PDF，并获取其中一页图像；具体许可档件与海关记录未取得。"
     ],
     "passages": [
       {
@@ -160,9 +170,11 @@
     "access": "passage_verified",
     "accessed": "2026-12-26",
     "url": "https://manifold.uhpress.hawaii.edu/read/b0ea932d-44f1-451d-a6d1-be71902b12fa/section/451e954b-1fe8-4d44-b41d-33b23b0a95bf",
-    "origin": null,
+    "origin": "GLICK-1980",
     "critique": [
-      "后出社会史研究，正文与底注尚未通读；部分数据依据官方统计，可能与档案指南指向的记录同源。不得将引用的原统计当已读。"
+      "后出社会史研究，正文与底注尚未通读；部分数据依据官方统计，可能与档案指南指向的记录同源。不得将引用的原统计当已读。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "019为同书另一章入口，并非另一独立学术著作。"
     ],
     "passages": [
       {
@@ -183,7 +195,9 @@
     "url": "https://manifold.uhpress.hawaii.edu/read/revolutionaries-monarchists-and-chinatowns/section/e018669e-ef96-41e6-8749-729857117c75",
     "origin": null,
     "critique": [
-      "后出研究；所引文献尚未逐项回查。开放版许可不等于可转载全文。作者关于选择赴檀原因的解释是推论，不能直接作人物心理事实。"
+      "后出研究；所引文献尚未逐项回查。开放版许可不等于可转载全文。作者关于选择赴檀原因的解释是推论，不能直接作人物心理事实。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "复核 pp.41–42，点击章注返回同页，未取得注1–6所引原版本；学者的资源解释与后出年谱目的叙述不等同。"
     ],
     "passages": [
       {
@@ -204,7 +218,8 @@
     "url": "https://history.state.gov/historicaldocuments/frus1894app1/d41",
     "origin": "TSUNGLI-YAMEN-KOMURA-DENBY-1894",
     "critique": [
-      "美国外交官据日方提供的中文副本作英译；宣战定性是外交官判断，战事归责陈述非独立证实。"
+      "美国外交官据日方提供的中文副本作英译；宣战定性是外交官判断，战事归责陈述非独立证实。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。"
     ],
     "passages": [
       {
@@ -223,9 +238,11 @@
     "access": "passage_verified",
     "accessed": "2026-12-26",
     "url": "https://history.state.gov//historicaldocuments/frus1894app1/d37",
-    "origin": "JAPAN-OTORI-SILL-1894",
+    "origin": "JAPAN-DECLARATION-18940801",
     "critique": [
-      "外交通知、日方官方表述经美方汇编，与中国方面通告来源链不同，但不能证明民众阅读或战事归责。"
+      "外交通知、日方官方表述经美方汇编，与中国方面通告来源链不同，但不能证明民众阅读或战事归责。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "017为同一官方宣战的日文转录；互校措辞，不作为两次独立证明。"
     ],
     "passages": [
       {
@@ -247,7 +264,9 @@
     "origin": "HSINGCHUNG-1929-TEXT",
     "critique": [
       "编注称最早见于1929年在檀报刊特刊，原标题亦有变动；当前未核1894年原件。与晚出党史可能有共同来源。",
-      "规则文字能说明载本所述组织原则，不证明实施、实际人数或动机。"
+      "规则文字能说明载本所述组织原则，不证明实施、实际人数或动机。",
+      "本轮重开同一版本并复核既有相关段落；仍非全年/全书通读。",
+      "本轮复核编注及正文，1929特刊检索无实读原页，不排除更早文本。"
     ],
     "passages": [
       {
@@ -273,7 +292,8 @@
     "url": "https://edata.nlpi.edu.tw/CNH/magazine/magazineview.aspx?ID=DB3D6BFFEBF1088F9C08829A9E89D9FF5C168CBB0627DBC94E9E36213C08596B636A9549B3D13432#page=1",
     "origin": null,
     "critique": [
-      "打开PDF文本提取可见作者、题名及递呈说法分歧；OCR重行、错字，未核扫描版面、期年及所列著作，不进入事实证据。"
+      "打开PDF文本提取可见作者、题名及递呈说法分歧；OCR重行、错字，未核扫描版面、期年及所列著作，不进入事实证据。",
+      "本轮可见数字提取文本，扫描截图失败；其所称顾颉刚在清档案中发现与016 OCR 所示检索报刊路径不同，两者均待版面对勘。"
     ],
     "passages": []
   },
@@ -283,13 +303,151 @@
     "creator": null,
     "edition": "Library of Congress 数字报纸，搜索结果 Image 3；直接打开失败",
     "kind": "press",
-    "access": "inaccessible",
+    "access": "metadata_verified",
     "accessed": "2026-12-26",
-    "url": "https://www.loc.gov/resource/sn82016410/1894-01-16/ed-1/?sp=3&st=text",
+    "url": "https://www.loc.gov/item/sn82016410/1894-01-16/ed-1/",
     "origin": null,
     "critique": [
-      "搜索摘要显示 Foreign Mail Service 栏；未见可独立定位原页，不登记航次或日期。"
+      "搜索摘要显示 Foreign Mail Service 栏；未见可独立定位原页，不登记航次或日期。",
+      "本轮馆藏项目页可见日期、版次及四页，原 resource 第3页和 gallery 均失败；无可核航次。原入口 https://www.loc.gov/resource/sn82016410/1894-01-16/ed-1/?sp=3&st=text"
     ],
     "passages": []
+  },
+  {
+    "id": "SRC-CH0001-014",
+    "title": "郑观应致盛宣怀函",
+    "creator": "郑观应（馆方归属）",
+    "edition": "上海图书馆盛宣怀档案知识库展览影像；馆方标光绪二十年五月，12.3×22.8厘米",
+    "kind": "private",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://sd.library.sh.cn/sd/home/images/11-SD041773-2.jpg",
+    "origin": "ZHENG-SHENG-LETTER-1894",
+    "critique": [
+      "馆方展览 https://sd.library.sh.cn/sd/home/lifetime “举荐孙中山”条给题名、日期及尺寸。影像已打开，手写局部可辨，不是全卷档案；文件名非已核档号。",
+      "引荐者为中介，非呈文收件人；馆方所述封套未见影像，护照申请及办理结果须再核。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "影像右部手写竖栏，孙逸仙与北游津门、上书傅相处；馆方条目 L119–129",
+        "summary": "函中提到孙及北上向傅相上书之意，并有介绍性措辞；支持引荐意图，不支持最终送达、会见、获准或李鸿章阅读。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-015",
+    "title": "《上李鸿章书》刊载照片（纪念馆网页图）",
+    "creator": null,
+    "edition": "孙中山相关纪念馆网页所附照片；说明标第七期，影像刊头不清",
+    "kind": "press",
+    "access": "metadata_verified",
+    "accessed": "2026-12-26",
+    "url": "https://www.sunyat-sen.org/uploadfile/2018/0104/20180104025439285.jpg",
+    "origin": "SUN-PETITION-WANGUO-69-70",
+    "critique": [
+      "关联说明页 https://www.sunyat-sen.org/index.php/portal/article/index.html?cid=214&id=26618 曾打开，二次重开失败。说明与001卷次不同；小图不能读刊头、卷号、日期或全文。不能据说明订正原登记。"
+    ],
+    "passages": []
+  },
+  {
+    "id": "SRC-CH0001-016",
+    "title": "孙公遗书（上李书前顾颉刚记）",
+    "creator": "顾颉刚（OCR署名）",
+    "edition": "Wikimedia Commons 所载 NLC 扫描 PDF；正文前印页1–3，OCR示1925-03-24；版次待核",
+    "kind": "popular",
+    "access": "metadata_verified",
+    "accessed": "2026-12-26",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/NLC416-07jh007655-20432_%E5%AD%AB%E5%85%AC%E9%81%BA%E6%9B%B8.pdf#page=5",
+    "origin": "SUN-PETITION-WANGUO-69-70",
+    "critique": [
+      "OCR L61–86似为顾在陈援庵提示下检索报刊的回述，并承认无法得知李反应；月份、卷数有明显识别错误，截图失败，不能作为原文引语或正式证据。"
+    ],
+    "passages": []
+  },
+  {
+    "id": "SRC-CH0001-017",
+    "title": "日清戦争宣戦の詔書",
+    "creator": null,
+    "edition": "世界と日本数据库，政策研究大学院大学・东京大学东洋文化研究所，日文转录，明治27年8月1日",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://worldjpn.net/documents/texts/pw/18940801.O1J.html",
+    "origin": "JAPAN-DECLARATION-18940801",
+    "critique": [
+      "数据库注明内阁・总理府、国立公文书馆；馆方展页 https://www.archives.go.jp/ayumi/kobetsu/m27_1894_02.html 已开，具体签署原档 https://www.digital.archives.go.jp/file/2519548 未成功打开。日文转录不是原签署件。",
+      "官方自我正当化和归责不能作独立事实，010是同一声明外交传播链。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "日期及来源栏 L6–16、宣告句 L18–20、日期 L24–26",
+        "summary": "文本列1894年8月1日并宣布对清开战；可对照日方外交通知，不能确定夏威夷获悉日期。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-018",
+    "title": "SS Belgic passenger list, January 27, 1894",
+    "creator": "Fran Taylor（转录者）",
+    "edition": "Immigrant Ships Transcribers Guild，2000-03-25；网页自报 NARA M1410 Reel 1 Vol 2 Page 15–16",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://www.immigrantships.net/v3/1800v3/belgic18940127.html",
+    "origin": null,
+    "critique": [
+      "志愿者转录；馆藏号系网页自报，底片原件未核。不是战时航次，所见部分不显示檀香山停靠，不据沉默断定未停靠。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "页首 L9–16、L23、尾注 L86–91",
+        "summary": "转录标香港1月4日、横滨1月13日启航与旧金山1月27日到达；仅为航运记录字段示例，不能与战讯或候选十月航次配对。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-019",
+    "title": "Sojourners and Settlers: Chinese Migrants in Hawaii — Ch.10",
+    "creator": "Clarence E. Glick",
+    "edition": "University Press of Hawaii 1980，Manifold 第10章在线入口",
+    "kind": "scholarship",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://manifold.uhpress.hawaii.edu/read/sojourners-and-settlers-chinese-migrants-in-hawaii/section/f08db413-5738-4389-b76c-00084f8914b3",
+    "origin": "GLICK-1980",
+    "critique": [
+      "同007一书，因引用定位分章入口登记。注26 The Friend, March 1894 p.24；注27 Hawaiian Star, Feb 15 1894（与005同链），两份原报均未实读。末句法律结局未由原法令核定。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "Ch.10 pp.221–223，L215–231，注26–27 L384–386",
+        "summary": "作者记述反职业限制的公开请愿和集会，并称拟议法案未成为法律；后者为需用正式议事与法令反查的学者结论，不是本次已核法律事实。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-020",
+    "title": "Mr. Willis to Mr. Gresham, No. 36",
+    "creator": "Albert S. Willis",
+    "edition": "FRUS 1894 Appendix II，doc 456 内 No.36，1894-02-14，p.1228",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://history.state.gov/historicaldocuments/frus1894app2/d456",
+    "origin": "WILLIS-STAR-HONOLULU-18940215",
+    "critique": [
+      "与005同一外交官及相邻呈报链；外交判断、社群代表转告和实际事态须分开。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "No.36，p.1228，L216–240，特别 L225、236",
+        "summary": "公使记录关于拟议法律的华人集会及流言，并明确表示不信相关传闻；报告表示一名代表告知集会旨在表达对拟议立法的意见。不能由此断定全体参与者或流言真伪。"
+      }
+    ]
   }
 ]
