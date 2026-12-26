@@ -58,3 +58,13 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - python3 scripts/check.py 通过 8 类 Schema、24 条记录。python3 -m unittest discover -s tests -v 通过 12 项。
 - 临时 python3 /tmp/sq02.py 逐章按章首、15 个标目及回指重建 JSON，与卷二全部 132 个字段对照，核初纲章题和十位重点人物列名，36 段叙事、36 组检索、49 条回指含 3 条跨卷、卷二 70,000 字。脚本不入仓，复核须独立计算。未验证检索命中率或历史判断。
 - git diff --cached --check 和七文件暂存清单通过。干净索引副本复跑以上三项通过。待审问题见 HANDOFF.md。
+
+## 2026-12-26 · P1-R02
+
+受审远端 main 为 71ae2f9ccf8a832a2d807e364a1a9b1839090db94a82da1605c5ab50033c1197，Actions 51396994119 成功，父提交 22e133c6。依 D01 更新本地验证快照，SHA-256 树 ae8a731e8f8530b1fa778fefb23bcb73b314bedc5133f5877d2d914b50a5275b 与远端相同。git status -sb、git log -3 --oneline、git diff、git fsck --no-dangling、跨版本差异检查完成。
+
+[独立复核](planning/reviews/02.md)退修，四项阻塞待 P1-02-FIX。原卷一及卷二 24 条 planned 登记、150,000 字规划不变，正文零字，未新增正式史料、事件、人物或主张。外核实际访问及边界见报告 A–F；Phase 1 未验收。
+
+- 临时 python3 /tmp/r02.py 独立逐章重建登记并比较 132 键、章序、初纲题名、15 标目、36 段叙事、36 组检索、十位重点人物和 49 条回指（含 3 条跨卷），70,000 字。脚本不入仓。
+- 首次沿用的临时虚拟环境路径已失效，系统 Python 3.12.16 检查通过。新建 /tmp/r02-venv 复用锁定依赖，python3 -m pip install -r requirements.txt --no-index 成功；python3 scripts/check.py 通过 8 类 Schema 和 24 条登记，python3 -m unittest discover -s tests -v 通过 12 项。
+- git diff --cached --check 与六文件清单通过，干净索引副本复跑结构、单测与独立章卡对照通过。
