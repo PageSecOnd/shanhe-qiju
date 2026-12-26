@@ -1,0 +1,295 @@
+[
+  {
+    "id": "SRC-CH0001-001",
+    "title": "上李鴻章陳救國大計書",
+    "creator": "孙文（数据库归属）",
+    "edition": "中山學術資料庫转录，《國父全集》第四冊，003–011；实际全集印本年份未核",
+    "kind": "private",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://sunology.culture.tw/detail/136d22b24de5b850e261d81e8a18fdb3/",
+    "origin": "SUN-PETITION-WANGUO-69-70",
+    "critique": [
+      "网站注明据《萬國公報》第69、70卷，标题及分段依据后出全集，日期据后出年谱；未见同期刊本、上呈原件及官署收件记录。",
+      "呈文系向官员陈述的政策建议及自我陈述，不能直接证明作者唯一动机、政策成效或实际送达。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "第四冊 p003，篇首自叙及次段；网页 L99–102、L170–175",
+        "summary": "呈文自述香山籍、香港医学经历与海外学习，向李陈述教育、土地利用、生产和货物流通为富强的重点。"
+      },
+      {
+        "key": "P2",
+        "locator": "网页“所謂貨能暢其流者”段落 L116–117；原印本具体页待校",
+        "summary": "呈文批评国内多重税卡和缺少对异地经商者的保护。"
+      },
+      {
+        "key": "P3",
+        "locator": "网页 L124，篇末前一段“竊以我國家自欲行西法以來”；原印本具体页待校",
+        "summary": "呈文把家乡生计困难与美洲排华、夏威夷限制劳工和茶商亏损联系起来；这是作者关于因果的叙述，不是经济统计。"
+      },
+      {
+        "key": "P4",
+        "locator": "网页注一至三 L129–135，元数据 L148–158",
+        "summary": "编注说明刊本卷次、原题、标题改订、分段及编定年月的来源；不证明递呈或读者。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-002",
+    "title": "「萬國公報」(Review of the Times)刊出先生上李鴻章書",
+    "creator": null,
+    "edition": "中山學術資料庫转录《國父年譜》，条目页末标77；具体版次待核",
+    "kind": "popular",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://sunology.yatsen.gov.tw/detail/b65e8a2ef166eca1e1761059237a70dd/",
+    "origin": "KMT-SUN-CHRONOLOGY",
+    "critique": [
+      "党史系统的后出年谱；有回顾性组织动机叙述，非同期船票或信函。",
+      "与呈文编注引用的年谱可能共享日期来源，不计作独立确认。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "条目元数据 L89–117；年谱上下文 L148–159，印页标77",
+        "summary": "年谱将刊出标为旧历九月／新历十月，并叙述赴檀及筹组；有引注但本次未核其被引版本。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-003",
+    "title": "The China Mail, 1894-10-19",
+    "creator": null,
+    "edition": "香港历史文本搜索系统 OCR，第1页（URL参数 p=1）；版面未看",
+    "kind": "press",
+    "access": "metadata_verified",
+    "accessed": "2026-12-26",
+    "url": "https://hkintexts.histsyn.com/series/histsyn-china-mail-engine/items/1894-10-19?p=1",
+    "origin": null,
+    "critique": [
+      "首开返回广告区 OCR，后续打开另一行返回不可访问；混行、错字明显，尚未核影像。可用于航运检索线索，不支持实际航次。"
+    ],
+    "passages": []
+  },
+  {
+    "id": "SRC-CH0001-004",
+    "title": "Omaha daily bee, September 6, 1894",
+    "creator": null,
+    "edition": "Library of Congress 数字报纸，搜索结果 Image 1；正文页打开失败",
+    "kind": "press",
+    "access": "inaccessible",
+    "accessed": "2026-12-26",
+    "url": "https://www.loc.gov/resource/sn99021999/1894-09-06/ed-1/?st=text",
+    "origin": null,
+    "critique": [
+      "检索摘要出现经檀香山的东亚消息，但直接打开失败；不得据摘要推导航期、实际到港或战讯真实性。"
+    ],
+    "passages": []
+  },
+  {
+    "id": "SRC-CH0001-005",
+    "title": "Mr. Willis to Mr. Gresham, No. 37",
+    "creator": "Albert S. Willis；附件为 Star 报纸摘录",
+    "edition": "Foreign Relations of the United States, 1894，doc 457，1894-02-15，pp.1237–1239及末尾决议",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://history.state.gov/historicaldocuments/frus1894app2/d457",
+    "origin": "WILLIS-STAR-HONOLULU-18940215",
+    "critique": [
+      "外交函与附件报纸是相互关联的转引链，不能视为两个独立佐证。英语报道的选材、称谓及可能转译需批判；非当事华人手稿。",
+      "诉求与法律实际通过、执行、个人态度分开；不采用报纸估算会众作统计。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "p.1237，No.37 及附件 Extract from the Star, February 15, 1894；网页 L180–199",
+        "summary": "美国驻檀公使报告华人就拟议立法集会并附新闻剪报；剪报报道商贩提交请愿、政府会议收到决议。"
+      },
+      {
+        "key": "P2",
+        "locator": "p.1239，集会讲话段，网页 L231–246（特别 L238–239、L245–246）",
+        "summary": "报道两位不同职业发言者对执照法案影响职业转换的担忧；为报纸所载发言，非逐字可信的个人口述原件。"
+      },
+      {
+        "key": "P3",
+        "locator": "附件末尾连续 Resolved 条款，网页 L254–256",
+        "summary": "决议要求平等待遇并指定代表呈递决议。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-006",
+    "title": "Records of the Chinese Bureau, 1842–1902",
+    "creator": "Hawaii State Archives（档案检索指南）",
+    "edition": "PDF finding aid；Introduction、Scope and Content、Series 493，编制与修订信息见各系列",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://ags.hawaii.gov/wp-content/uploads/2019/04/chinese-bureau_fa.pdf#page=3",
+    "origin": "HAWAII-CHINESE-BUREAU-GUIDE",
+    "critique": [
+      "现代馆藏指南而非1894年许可原件。描述可用类别，不证明任一特定人员记录在册；许可条文需另核。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "Introduction / Agency History，网页文本 L55–71",
+        "summary": "指南描述入境许可制度及不同记录类型，并指出档案总体开放。实际利用仍需核具体档件。"
+      },
+      {
+        "key": "P2",
+        "locator": "Scope and Content，Sections I–II，L74–84",
+        "summary": "指南注明部分行政记录及个别许可不全；证书和发证簿可互补。"
+      },
+      {
+        "key": "P3",
+        "locator": "Series 493，p.4，L98–114；Series 270 related records，L162–163",
+        "summary": "目录列1893–1898出入境统计、行政账簿和相关海关旅客清单 Series 82。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-007",
+    "title": "Sojourners and Settlers: Chinese Migrants in Hawaii",
+    "creator": "Clarence E. Glick",
+    "edition": "University Press of Hawaii，1980；University of Hawai‘i Press Manifold，第1章在线版",
+    "kind": "scholarship",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://manifold.uhpress.hawaii.edu/read/b0ea932d-44f1-451d-a6d1-be71902b12fa/section/451e954b-1fe8-4d44-b41d-33b23b0a95bf",
+    "origin": null,
+    "critique": [
+      "后出社会史研究，正文与底注尚未通读；部分数据依据官方统计，可能与档案指南指向的记录同源。不得将引用的原统计当已读。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "Ch.1 The Cycle of Migration，From Regulation to Exclusion，网页 L287–302",
+        "summary": "论述劳工移民政策、进出境计数与职业类别差异；提示返回入境包含重复个人，不能简单等于独立移民人数。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-008",
+    "title": "Revolutionaries, Monarchists, and Chinatowns: Chinese Politics in the Americas and the 1911 Revolution",
+    "creator": "L. Eve Armentrout Ma",
+    "edition": "University of Hawai‘i Press，1990；2019开放版，Manifold 第2章",
+    "kind": "scholarship",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://manifold.uhpress.hawaii.edu/read/revolutionaries-monarchists-and-chinatowns/section/e018669e-ef96-41e6-8749-729857117c75",
+    "origin": null,
+    "critique": [
+      "后出研究；所引文献尚未逐项回查。开放版许可不等于可转载全文。作者关于选择赴檀原因的解释是推论，不能直接作人物心理事实。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "Ch.2 The Founding of the Political Parties，The Founding of the Hsing-Chung Hui，pp.41–42，网页 L116–125",
+        "summary": "作者将战局、孙文既有海外关系及兄长商界资源并置为解释，并列待查的熟人及中介；关系及动机须追溯注1–6。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-009",
+    "title": "Mr. Denby, chargé, to Mr. Gresham, No. 42",
+    "creator": "Chas. Denby, Jr.；附件为总理衙门通告英译",
+    "edition": "FRUS 1894 Appendix I，doc 41，1894-08-06，p.54",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://history.state.gov/historicaldocuments/frus1894app1/d41",
+    "origin": "TSUNGLI-YAMEN-KOMURA-DENBY-1894",
+    "critique": [
+      "美国外交官据日方提供的中文副本作英译；宣战定性是外交官判断，战事归责陈述非独立证实。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "p.54，No.42 及 Inclosure in No.42，网页 L123–143",
+        "summary": "报告区分8月6日发文、9月22日收件，附件原文日期换算为7月31日；说明记录中的三个时间不应混用。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-010",
+    "title": "Mr. Sill to Mr. Gresham, No. 38",
+    "creator": "John M. B. Sill；附件 K. Otori 转述 Mutsu Munemitsu",
+    "edition": "FRUS 1894 Appendix I，doc 37，附件1，p.50",
+    "kind": "archive",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://history.state.gov//historicaldocuments/frus1894app1/d37",
+    "origin": "JAPAN-OTORI-SILL-1894",
+    "critique": [
+      "外交通知、日方官方表述经美方汇编，与中国方面通告来源链不同，但不能证明民众阅读或战事归责。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "p.50，Inclosure 1 in No.38，1894-08-06，网页 L136–149",
+        "summary": "通知称7月31日向东京外国使节发出通告，8月1日以诏书正式宣战；为日方外交文件的传递记录。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-011",
+    "title": "檀香山興中會成立宣言",
+    "creator": null,
+    "edition": "中山學術資料庫转录《國父全集》第二冊，001–002；后出转录版",
+    "kind": "propaganda",
+    "access": "passage_verified",
+    "accessed": "2026-12-26",
+    "url": "https://sunology.culture.tw/detail/08ea2b150635fbd81699b46942830247/",
+    "origin": "HSINGCHUNG-1929-TEXT",
+    "critique": [
+      "编注称最早见于1929年在檀报刊特刊，原标题亦有变动；当前未核1894年原件。与晚出党史可能有共同来源。",
+      "规则文字能说明载本所述组织原则，不证明实施、实际人数或动机。"
+    ],
+    "passages": [
+      {
+        "key": "P1",
+        "locator": "p001–002，篇首、第一条及第七条，网页 L99–109、L147–159",
+        "summary": "载本呼吁联合境内外华人，强调信息阻隔及会员引荐。具体制度与募资交CH-0002研究。"
+      },
+      {
+        "key": "P2",
+        "locator": "编注一，网页 L113–119、L162",
+        "summary": "编者追溯至1929年出版物，说明“宣言”题名为后来沿用，不能以网页标注日期当存世原件日期。"
+      }
+    ]
+  },
+  {
+    "id": "SRC-CH0001-012",
+    "title": "國父上李鴻章書：時間經過等問題之整理及分析",
+    "creator": "李玉彬",
+    "edition": "國立公共資訊圖書館 數位資料 PDF OCR；刊名及期年待核",
+    "kind": "popular",
+    "access": "metadata_verified",
+    "accessed": "2026-12-26",
+    "url": "https://edata.nlpi.edu.tw/CNH/magazine/magazineview.aspx?ID=DB3D6BFFEBF1088F9C08829A9E89D9FF5C168CBB0627DBC94E9E36213C08596B636A9549B3D13432#page=1",
+    "origin": null,
+    "critique": [
+      "打开PDF文本提取可见作者、题名及递呈说法分歧；OCR重行、错字，未核扫描版面、期年及所列著作，不进入事实证据。"
+    ],
+    "passages": []
+  },
+  {
+    "id": "SRC-CH0001-013",
+    "title": "Hawaii holomua = Progress, January 16, 1894",
+    "creator": null,
+    "edition": "Library of Congress 数字报纸，搜索结果 Image 3；直接打开失败",
+    "kind": "press",
+    "access": "inaccessible",
+    "accessed": "2026-12-26",
+    "url": "https://www.loc.gov/resource/sn82016410/1894-01-16/ed-1/?sp=3&st=text",
+    "origin": null,
+    "critique": [
+      "搜索摘要显示 Foreign Mail Service 栏；未见可独立定位原页，不登记航次或日期。"
+    ],
+    "passages": []
+  }
+]

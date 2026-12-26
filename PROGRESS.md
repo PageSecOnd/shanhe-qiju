@@ -86,3 +86,16 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - Python 3.12 独立虚拟环境复用锁定依赖，python -m pip install -r requirements.txt --no-index 成功。python scripts/check.py 通过 8 类 Schema、24 条登记；python -m unittest discover -s tests -v 通过 12 项。
 - 临时 python /tmp/r02-recheck.py 独立解析并比较初稿与修订稿全部 132 键，核 12 章、70,000 字、49 条回指含 3 条跨卷、36 段叙事、36 组检索、十位初纲人物；确认仅四项 question 及六项 scope 变化。脚本不入仓。十八项内容另经人工复验，结构检查不证明历史事实。
 - git diff --cached --check 与六文件暂存清单通过；原始规划、初纲、原审及卷一文件不变。干净索引副本复跑结构、单测和独立重算通过。
+
+## 2026-12-26 · P1-ROLL / CH-0001 首轮研究
+
+输入远端 main b066dc8abfa1feba57d591f8a1b2e73bf8e93d8bd31148837c1a68461f91bd15，Actions 51935204709 成功。按 D01 同步 P1-R02-RECHECK 六文件到本地临时验证仓，42 份正式文件逐份从该 SHA 读回与本地内容比较一致；git status -sb、git log -3、git diff 已检查。本地快照提交不作为正式远端历史。
+
+所有者批准 D15；保留整体版本尺度与全部核查，改章级滚动依赖。本次完成简报、首轮发现及候选段落预核，验证未完成，见 [发现矩阵](research/notes/CH-0001/discovery.md)。共 13 个正式来源记录，9 个 passage_verified、2 个 metadata_verified、2 个 inaccessible，17 个可定位段落键；0 个全文通读，0 人物／事件／组织／任职／关系／主张，0 字正文。当前 24 个章登记，CH-0001 discovery，其余23项 planned；预算保持卷一 80,000 字（首章 4800）、卷二 70,000 字。两卷原规划及复核未改。P1-03 仍可规划但暂缓，无全书里程碑提升或标签。
+
+本地 Python 3.12.16，已具既有验证依赖。网页检索与打开、FRUS、中山學術資料庫、夏威夷档案指南、大学出版社部分文本可访问；LOC 两项候选原页打开失败，港史 OCR 混行且二次访问失败。未下载全文、未购买材料、未绕过限制。未见同期上书原刊、收讫原件、可配对航次、家信，也未独立核任何主张。后续 W-CH-0001-VERIFY 优先追这些缺口，查证失败则收窄。
+
+- python3 scripts/check.py 通过 8 类 Schema、37 条生产记录（24章+13来源）；python3 -m unittest discover -s tests -v 通过12项。
+- 临时 Python 对照检查通过：原24条登记仅 CH-0001 stage 变动，12+12章和总预算保持不变；13来源按状态分布及段落非空规则一致，17段。结构检查不验证来源真伪、解释或独立性。
+- 独立虚拟环境 /tmp/sq-roll-venv（复用系统已安装的锁定版本）执行 python -m pip install -r requirements.txt --no-index、结构检查与12项单测通过。12 文件暂存清单、git diff --cached --check、git fsck --no-dangling 通过。
+- 从 git checkout-index 导出的干净暂存副本复跑结构和12项单测均通过。正式远端 SHA 与 CI 由发布后核对，下次恢复以 GitHub 对应事件记录为准。
