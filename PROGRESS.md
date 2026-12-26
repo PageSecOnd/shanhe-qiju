@@ -76,3 +76,13 @@ Phase 0 工程验收记录。十卷初纲 120 个候选章题，约 80 万字预
 - Python 3.12.16 独立虚拟环境复用锁定依赖，python -m pip install -r requirements.txt --no-index 成功。python scripts/check.py 通过 8 类 Schema、24 项登记，python -m unittest discover -s tests -v 通过 12 项。
 - 临时 python /tmp/sq02-fix-check.py 逐章对照改前快照、章卡、初纲与 JSON，拒重键，对照 132 个键值、15 标目及每章三步叙事。共 12 章、70,000 字、36 段叙事、36 组检索、十位重点人物、49 条回指（3 条跨卷），仅四项 question 和六项 scope 变化。原复核、卷一章卡及登记、卷一两份审查与初纲逐字不变。脚本不入仓，独立复验需重算。
 - 七文件清单及 git diff --cached --check 通过，从干净索引副本复跑以上三项通过。测试只验证结构和一致性。
+
+## 2026-12-26 · P1-R02-RECHECK
+
+远端 main 输入 710acd61cd43e337bec396e7ae4a8b9eca566a50a71b16e7f1c3f1276ae92f1d，Actions 51934081033 成功。核父链 b911f3d4、71ae2f9c，三版验证快照与各自远端文件树相同。git status -sb、git log -3 --oneline、git diff、git fsck --no-dangling、跨版本差异检查完成。
+
+[独立复验](planning/reviews/02-recheck.md)通过，F1–F4 关闭。仅交 P1-03。两卷 24 章均 planned，150,000 字预算，正文零字。未新增外部史料核读或正式研究实体，Phase 1 尚未验收。
+
+- Python 3.12 独立虚拟环境复用锁定依赖，python -m pip install -r requirements.txt --no-index 成功。python scripts/check.py 通过 8 类 Schema、24 条登记；python -m unittest discover -s tests -v 通过 12 项。
+- 临时 python /tmp/r02-recheck.py 独立解析并比较初稿与修订稿全部 132 键，核 12 章、70,000 字、49 条回指含 3 条跨卷、36 段叙事、36 组检索、十位初纲人物；确认仅四项 question 及六项 scope 变化。脚本不入仓。十八项内容另经人工复验，结构检查不证明历史事实。
+- git diff --cached --check 与六文件暂存清单通过；原始规划、初纲、原审及卷一文件不变。干净索引副本复跑结构、单测和独立重算通过。
